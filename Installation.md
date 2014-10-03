@@ -24,8 +24,11 @@ Manual installation is possible if you are familiar with python package manageme
     `easy_install-3.3 install pip`
   * Once pip is installed, use it to install IPython.  Again, make sure you are using the version of pip you just installed.
     `pip3 install ipython[all]`
-  * install the lambda notebook from github, e.g. from [https://github.com/rawlins/lambda-notebook/archive/master.zip](https://github.com/rawlins/lambda-notebook/archive/master.zip).
+  * Install the lambda notebook from github, e.g. download from [https://github.com/rawlins/lambda-notebook/archive/master.zip](https://github.com/rawlins/lambda-notebook/archive/master.zip) or cloning the repository locally.
+  * From the lambda_notebook directory, `./lambda_notebook.py`
 
-### installation in a virtualenv (advanced)
+Things should also work fine with anaconda or enthought, but I haven't tested these (and using python 3 in these is not necessarily straightforward).
 
-The lambda notebook can be installed in a virtualenv, if you'd rather not install IPython globally.  See `build_support/build_venv.sh` for a shell script to do this in a unix environment.
+### Installation in a virtualenv (advanced)
+
+The lambda notebook can be installed in a virtualenv, if you'd rather not install IPython globally.  See `build_support/build_venv.sh` for a shell script to bootstrap a self-contained virtualenv in a unix environment.
