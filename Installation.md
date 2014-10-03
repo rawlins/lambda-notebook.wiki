@@ -1,12 +1,12 @@
 Prerequisites: python 3.3.x, and IPython 2.0+ (with all dependencies).  
 
-## Installation via a self-contained download (mac only, easy)
+### Installation via a self-contained download (mac only, easy)
 
 coming soon...
 
-## Installation via macports (mac only)
+### Installation via macports (mac only)
 
-The easiest way to install is probably via [macports](http://www.macports.org/).  If you are using Macports, the following installation steps should get it running from scratch: (thanks to Robert Adesam for these)
+The easiest way to install is probably via [macports](http://www.macports.org/).  If you are using Macports, the following installation steps in terminal should get it running from scratch: (thanks to Robert Adesam for these)
 
   1. sudo port install python33 py33-ipython py33-zmq py33-jinja2 py33-tornado
   2. sudo ln -s /opt/local/bin/python3.3 /opt/local/bin/python3
@@ -15,7 +15,7 @@ The easiest way to install is probably via [macports](http://www.macports.org/).
   5. cd lambda-notebook-master
   6. ./lambda_notebook.py
 
-## installation via easy_install / pip (all platforms)
+### Installation via easy_install / pip (all platforms)
 
 Manual installation is possible if you are familiar with python package management.  See [http://ipython.org/install.html](http://ipython.org/install.html) for more on installing IPython.
 
@@ -26,6 +26,6 @@ Manual installation is possible if you are familiar with python package manageme
     `pip3 install ipython[all]`
   * install the lambda notebook from github, e.g. from [https://github.com/rawlins/lambda-notebook/archive/master.zip](https://github.com/rawlins/lambda-notebook/archive/master.zip).
 
-## installation in a virtualenv (advanced)
+### installation in a virtualenv (advanced)
 
 The lambda notebook can be installed in a virtualenv, if you'd rather not install IPython globally.  See `build_support/build_venv.sh` for a shell script to do this in a unix environment.
