@@ -2,7 +2,9 @@ Prerequisites: python 3.3.x, and IPython 2.0+ (with all dependencies).
 
 ### Installation via a self-contained download (mac only, easy)
 
-coming soon...
+On 10.8 or later, download the current release, alpha version 0.5, from [https://github.com/rawlins/lambda-notebook/releases/download/v0.5/Lambda.Notebook-0.5.dmg](https://github.com/rawlins/lambda-notebook/releases/download/v0.5/Lambda.Notebook-0.5.dmg).  Open the dmg and drag the app to your Applications folder (or wherever you'd like it).  You may need to enable it in gatekeeper.  (See the README.txt for more details.)
+
+On 10.6 or 10.7, you can get a (very untested) dmg [https://github.com/rawlins/lambda-notebook/releases/download/v0.5/Lambda.Notebook-0.5.for.10.6.dmg](here).
 
 ### Installation via macports (mac only)
 
