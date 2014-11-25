@@ -24,10 +24,10 @@ Manual installation is possible if you are familiar with python package manageme
   * For python 3, get an installer via [http://www.python.org/](http://www.python.org/).
   * If easy_install does not come bundled with your installation of python 3, you may need to install setuptools.  See [https://pypi.python.org/pypi/setuptools](https://pypi.python.org/pypi/setuptools).
   * Once easy_install is installed, use _the version of easy_install from python 3_ to install pip.
-    `easy_install-3.3 install pip`
+    `easy_install-3.4 install pip` (for python 3.4, the latest version)
   * Once pip is installed, use it to install IPython.  Again, make sure you are using the version of pip you just installed.
     `pip3 install ipython[all]`
-  * Install the lambda notebook from github, e.g. by downloading from [https://github.com/rawlins/lambda-notebook/archive/master.zip](https://github.com/rawlins/lambda-notebook/archive/master.zip) or by cloning the repository locally.
+  * Install the lambda notebook from github, e.g. by downloading from [https://github.com/rawlins/lambda-notebook/archive/master.zip](https://github.com/rawlins/lambda-notebook/archive/master.zip) or by cloning the repository locally.  (Steps 3-5 above will do this.)
   * From the lambda_notebook directory, `./lambda_notebook.py`
 
 Things should also work fine with anaconda or enthought, but I haven't tested these (and using python 3 in these is not necessarily straightforward).
