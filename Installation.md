@@ -10,12 +10,12 @@ On 10.6 or 10.7, you can get a (very untested) dmg [here](https://github.com/raw
 
 The easiest way to install is probably via [macports](http://www.macports.org/).  If you are using Macports, the following installation steps in terminal should get it running from scratch: (thanks to Robert Adesam for these)
 
-  1. sudo port install python34 py34-ipython py34-zmq py34-jinja2 py34-tornado
-  2. sudo ln -s /opt/local/bin/python3.4 /opt/local/bin/python3
-  3. curl -O https://codeload.github.com/rawlins/lambda-notebook/zip/master
-  4. unzip master
-  5. cd lambda-notebook-master
-  6. ./lambda_notebook.py
+  1. `sudo port install python34 py34-ipython py34-zmq py34-jinja2 py34-tornado`
+  2. `sudo ln -s /opt/local/bin/python3.4 /opt/local/bin/python3`
+  3. `curl -O https://codeload.github.com/rawlins/lambda-notebook/zip/master`
+  4. `unzip master`
+  5. `cd lambda-notebook-master`
+  6. `./lambda_notebook.py`
 
 ### Installation via easy_install / pip (all platforms)
 
