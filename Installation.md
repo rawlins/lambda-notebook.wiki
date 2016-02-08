@@ -1,6 +1,6 @@
 Prerequisites: python 3 (>3.3), and Jupyter 4 (with all dependencies).  
 
-The current version of the lambda notebook is 0.6, download the source here: [https://github.com/rawlins/lambda-notebook/archive/v0.6.zip](https://github.com/rawlins/lambda-notebook/archive/v0.6.zip)
+The current version of the lambda notebook is 0.6.1, download the source here: [https://github.com/rawlins/lambda-notebook/archive/v0.6.1.zip](https://github.com/rawlins/lambda-notebook/archive/v0.6.1.zip)
 
 ### Installation via pip (all platforms, recommended for the current version)
 
