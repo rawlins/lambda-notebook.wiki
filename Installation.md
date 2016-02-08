@@ -2,7 +2,7 @@ Prerequisites: python 3 (>3.3), and Jupyter 4 (with all dependencies).
 
 The current version of the lambda notebook is 0.6, download the source here: [https://github.com/rawlins/lambda-notebook/archive/v0.6.zip](https://github.com/rawlins/lambda-notebook/archive/v0.6.zip)
 
-### Installation via pip (all platforms, [b]recommended for the current version[/b])
+### Installation via pip (all platforms, recommended for the current version)
 
   1. First, install current Python 3 via [http://www.python.org/](http://www.python.org/).  See [http://ipython.org/install.html](http://ipython.org/install.html) for more on installing IPython.
   2. From the command line, use pip to install IPython.  It is best to do this by calling `pip3` to make it explicitly python3.
@@ -13,7 +13,7 @@ The current version of the lambda notebook is 0.6, download the source here: [ht
 
 Things should also work fine with anaconda or enthought, but I haven't tested these.
 
-### Installation via a self-contained download (mac only, easy, but [b]outdated[/b])
+### Installation via a self-contained download (mac only, easy, but outdated)
 
 On 10.8 or later, download alpha version 0.5, from [https://github.com/rawlins/lambda-notebook/releases/download/v0.5/Lambda.Notebook-0.5.dmg](https://github.com/rawlins/lambda-notebook/releases/download/v0.5/Lambda.Notebook-0.5.dmg).  Open the dmg and drag the app to your Applications folder (or wherever you'd like it).  You may need to enable it in gatekeeper.  (See the README.txt for more details.)
 
