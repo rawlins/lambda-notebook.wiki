@@ -6,7 +6,6 @@ The current version of the lambda notebook is 0.6.1, download the source here: [
 
   1. First, install current Python 3 via [http://www.python.org/](http://www.python.org/).  See [http://ipython.org/install.html](http://ipython.org/install.html) for more on installing IPython.
   2. From the command line, use pip to install IPython.  It is best to do this by calling `pip3` to make it explicitly python3.
-    `pip3 install ipython[all]`
     `pip3 install jupyter`
   3. Install the lambda notebook from github, e.g. by downloading from the link above or the master at [https://github.com/rawlins/lambda-notebook/archive/master.zip](https://github.com/rawlins/lambda-notebook/archive/master.zip), or by cloning the repository locally.
   4. At the command line in the lambda_notebook directory, run `./lambda_notebook.py`, which will install the kernel and launch a notebook pointed at a directory with the pre-installed notebooks.
