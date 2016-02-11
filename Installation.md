@@ -6,15 +6,17 @@ The current version of the lambda notebook is 0.6.1, download the source here: [
 
   1. First, install current Python 3 via [http://www.python.org/](http://www.python.org/).  See [http://ipython.org/install.html](http://ipython.org/install.html) for more on installing IPython.
   2. From the command line, use pip to install IPython.  It is best to do this by calling `pip3` to make it explicitly python3.
-    `pip3 install jupyter`
+    * `pip3 install jupyter`
+    * Note that to successfully finish installing, this method may require a compiler.  If you get an error message partway through the process, Jupyter notebook probably won't work.
+    * On OS X, this probably means you need to install the command line tools via XCode (a free install from the app store).
   3. Install the lambda notebook from github, e.g. by downloading from the link above or the master at [https://github.com/rawlins/lambda-notebook/archive/master.zip](https://github.com/rawlins/lambda-notebook/archive/master.zip), or by cloning the repository locally.
   4. At the command line in the lambda_notebook directory, run `./lambda_notebook.py`, which will install the kernel and launch a notebook pointed at a directory with the pre-installed notebooks.
 
-Things should also work fine with anaconda or enthought, but I haven't tested these.
+If you have problems, I've had reports that installing anaconda works for getting all the prerequisites.
 
 ### Installation via a self-contained download (mac only, easy, but outdated)
 
-On 10.8 or later, download alpha version 0.5, from [https://github.com/rawlins/lambda-notebook/releases/download/v0.5/Lambda.Notebook-0.5.dmg](https://github.com/rawlins/lambda-notebook/releases/download/v0.5/Lambda.Notebook-0.5.dmg).  Open the dmg and drag the app to your Applications folder (or wherever you'd like it).  You may need to enable it in gatekeeper.  (See the README.txt for more details.)
+On 10.8 or later, download lambda notebook alpha version 0.5, from [https://github.com/rawlins/lambda-notebook/releases/download/v0.5/Lambda.Notebook-0.5.dmg](https://github.com/rawlins/lambda-notebook/releases/download/v0.5/Lambda.Notebook-0.5.dmg).  Open the dmg and drag the app to your Applications folder (or wherever you'd like it).  You may need to enable it in gatekeeper.  (See the README.txt for more details.)
 
 On 10.6 or 10.7, you can get a (very untested) dmg [here](https://github.com/rawlins/lambda-notebook/releases/download/v0.5/Lambda.Notebook-0.5.for.10.6.dmg).
 
