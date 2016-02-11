@@ -4,7 +4,13 @@ The current version of the lambda notebook is 0.6.1, download the source here: [
 
 After you install, I highly recommend installing a full version of MathJax and switching renderers.  Instructions here: [MathJax installation](https://github.com/rawlins/lambda-notebook/wiki/MathJax-installation).
 
-### Installation via pip (all platforms, recommended for the current version)
+### Installation via anaconda+download (all platforms, recommended for the current version if you don't want to mess with the command line)
+
+  1. Install [Anaconda](https://www.continuum.io/downloads).
+  2. Install the lambda notebook from github, e.g. by downloading from the link above or the master at [https://github.com/rawlins/lambda-notebook/archive/master.zip](https://github.com/rawlins/lambda-notebook/archive/master.zip), or by cloning the repository locally.
+  4. At the command line in the lambda_notebook directory, run `python3 lambda_notebook.py`, which will install the kernel and launch a notebook pointed at a directory with the pre-installed notebooks.
+
+### Installation via pip+download (all platforms, recommended for the current version)
 
   1. First, install current Python 3 via [http://www.python.org/](http://www.python.org/).  See [http://ipython.org/install.html](http://ipython.org/install.html) for more on installing IPython.
   2. From the command line, use pip to install IPython/Jupyter.  It is best to do this by calling `pip3` to make it explicitly python3.  More on installing Jupyter: [http://jupyter.readthedocs.org/en/latest/install.html](http://jupyter.readthedocs.org/en/latest/install.html)
@@ -13,8 +19,6 @@ After you install, I highly recommend installing a full version of MathJax and s
     * On OS X, this probably means you need to install the command line tools via XCode (a free install from the app store).  Or try [anaconda](https://www.continuum.io/downloads).
   3. Install the lambda notebook from github, e.g. by downloading from the link above or the master at [https://github.com/rawlins/lambda-notebook/archive/master.zip](https://github.com/rawlins/lambda-notebook/archive/master.zip), or by cloning the repository locally.
   4. At the command line in the lambda_notebook directory, run `./lambda_notebook.py`, which will install the kernel and launch a notebook pointed at a directory with the pre-installed notebooks.
-
-If you have problems in steps 1-2, I've had reports that installing [anaconda](https://www.continuum.io/downloads) works well for getting all the prerequisites.
 
 ### Installation via a self-contained download (mac only, easy, but outdated)
 
