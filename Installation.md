@@ -18,7 +18,7 @@ After you install, I highly recommend installing a full version of MathJax and s
     * Note that to successfully finish installing, this method may require a compiler.  If you get an error message partway through the process, Jupyter notebook probably won't work.
     * On OS X, this probably means you need to install the command line tools via XCode (a free install from the app store).  Or try [anaconda](https://www.continuum.io/downloads).
   3. Install the lambda notebook from github, e.g. by downloading from the link above or the master at [https://github.com/rawlins/lambda-notebook/archive/master.zip](https://github.com/rawlins/lambda-notebook/archive/master.zip), or by cloning the repository locally.
-  4. At the command line in the lambda_notebook directory, run `./lambda_notebook.py`, which will install the kernel and launch a notebook pointed at a directory with the pre-installed notebooks.
+  4. At the command line in the lambda_notebook directory, run `python3 lambda_notebook.py`, which will install the kernel and launch a notebook pointed at a directory with the pre-installed notebooks.
 
 ### Installation via a self-contained download (mac only, easy, but outdated)
 
