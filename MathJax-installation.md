@@ -1,6 +1,6 @@
 # MathJax installation
 
-For using the lambda notebook, I strongly recommend locally installing a full version of MathJax; Jupyter notebook ships only with the HTML renderer, which doesn't always work so well for the lambda notebook's use cases.  (Especially in tree representations.)  In addition, at the time of writing Jupyter ships with an older version of MathJax that has bugs which significantly degrade the appearance of composition trees in the lambda notebook; this is fixed in current MathJax 2.6.
+For using the lambda notebook, I strongly recommend locally installing a full version of MathJax; Jupyter notebook ships only with the HTML renderer, which doesn't always work so well for the lambda notebook's use cases.  (Especially in tree representations.)  In addition, at the time of writing Jupyter ships with an older version of MathJax that has bugs which significantly degrade the appearance of composition trees in the lambda notebook; this is fixed in current MathJax 2.6.  (Jupyter 4.2 will also have the updated MathJax.)
 
 The recommended renderers for Firefox are SVG, and common HTML (new with MathJax 2.6).  You can switch renderers by right-clicking on a formula, and selection `Math Settings -> Math Renderer`.
 
