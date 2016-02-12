@@ -7,7 +7,7 @@ The recommended renderers for Firefox are SVG, and common HTML (new with MathJax
 Currently, installing a full mathjax version is slightly technical.
 
  1. [Download and unzip](http://mathjax.readthedocs.org/en/latest/installation.html) the latest MathJax; at the time of writing this is [version 2.6](https://github.com/mathjax/MathJax/archive/v2.6-latest.zip).  
- 2. Move the resulting folder into your nbextensions folder, and rename it `MathJax`.  Your nbextensions folder can be found in the Jupyter data directory, whose location varies per OS.  You can find it by typing at the command line, `jupyter --data-dir`.  On OS X this will be `~/Library/Jupyter`.
+ 2. Move the resulting folder into your nbextensions folder, and rename it `MathJax`.  Your nbextensions folder can be found in the Jupyter data directory, whose location varies per OS.  You can find it by typing at the command line, `jupyter --data-dir`.  On OS X this will be `~/Library/Jupyter`.  If the directory `nbextensions` doesn't exist, just create it at that location.
  3. Edit your Jupyter notebook configuration.  You may need to create this by running `jupyter notebook --generate-config` -- it will tell you where it put it.  On OS X/linux this should be `~/.jupyter/jupyter_notebook_config.py`.
  4. To this file, add the line: `c.NotebookApp.mathjax_url = 'nbextensions/MathJax/MathJax.js'`.
  5. (re-)start the notebook server.
