@@ -1,6 +1,6 @@
 Prerequisites: python 3 (>3.3), and Jupyter 4 (with all dependencies).  
 
-The current alpha release version of the lambda notebook is 0.6.2, download the source here: [https://github.com/rawlins/lambda-notebook/archive/v0.6.2.zip](https://github.com/rawlins/lambda-notebook/archive/v0.6.2.zip)
+The current alpha release version of the lambda notebook is 0.6.3, download the source here: [https://github.com/rawlins/lambda-notebook/archive/v0.6.3.zip](https://github.com/rawlins/lambda-notebook/archive/v0.6.3.zip)
 
 After you install, I highly recommend installing a full version of MathJax and switching renderers.  Instructions here: [MathJax installation](https://github.com/rawlins/lambda-notebook/wiki/MathJax-installation).
 
@@ -22,7 +22,7 @@ Warning, this is a ~400MB download and the install process can take quite a whil
   3. Install the lambda notebook from github, e.g. by downloading from the link above or the master at [https://github.com/rawlins/lambda-notebook/archive/master.zip](https://github.com/rawlins/lambda-notebook/archive/master.zip), or by cloning the repository locally.
   4. At the command line in the lambda_notebook directory, run `python3 lambda_notebook.py`, which will install the kernel and launch a notebook pointed at a directory with the pre-installed notebooks.
 
-### Installation via a self-contained download (mac only, easy, but outdated)
+### Installation via a self-contained download (mac only, easy, but very outdated)
 
 On 10.8 or later, download lambda notebook alpha version 0.5, from [https://github.com/rawlins/lambda-notebook/releases/download/v0.5/Lambda.Notebook-0.5.dmg](https://github.com/rawlins/lambda-notebook/releases/download/v0.5/Lambda.Notebook-0.5.dmg).  Open the dmg and drag the app to your Applications folder (or wherever you'd like it).  You may need to enable it in gatekeeper.  (See the README.txt for more details.)
 
@@ -31,4 +31,4 @@ On 10.6 or 10.7, you can get a (very untested) dmg [here](https://github.com/raw
 ### Other installation methods
 
  * You can install the dependencies via your OS's package manager, such as macports.  This is not recommended, as it may lead to out of date versions of Jupyter.
- * The lambda notebook can be installed in a virtualenv, if you'd rather not install IPython globally.  See `build_support/build_venv.sh` for a shell script to bootstrap a self-contained virtualenv in a unix environment.
+ * If you are technically inclined and prefer virtualization, the lambda notebook can be installed with `docker pull rawlins/lambda-notebook`.  This also (at the moment) pulls the jupyter datascience-notebook, so it is a very large pull, ~5GB.  See [https://github.com/rawlins/ling-docker](https://github.com/rawlins/ling-docker) for more information.
