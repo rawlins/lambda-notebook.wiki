@@ -6,11 +6,11 @@ After you install, I highly recommend installing a full version of MathJax and s
 
 ### Installation via anaconda+download (all platforms, recommended for the current version)
 
-Warning, this is a ~400MB download and the install process can take quite a while.
+Warning, this is a ~400MB download and the process can take a bit of time, so I don't recommend doing it in class (or the like).
 
   1. Install [Anaconda](https://www.continuum.io/downloads).
   2. Install the lambda notebook from github, e.g. by downloading from the link above or the master at [https://github.com/rawlins/lambda-notebook/archive/master.zip](https://github.com/rawlins/lambda-notebook/archive/master.zip), or by cloning the repository locally.
-  4. At the command line in the lambda_notebook directory, run `python3 lambda_notebook.py`, which will install the kernel and launch a notebook pointed at a directory with the pre-installed notebooks.
+  4. Run "lambda_notebook.py" in the install directory.  On some systems you should be able to just double-click on this, or double click on "lambda_notebook.command" (mac), or on "lambda_notebook.cmd" (windows).  On linux you should just run it from the command line.
 
 ### Installation via pip+download (all platforms, recommended for the current version if you're comfortable with the command line)
 
