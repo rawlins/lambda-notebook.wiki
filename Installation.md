@@ -1,6 +1,6 @@
 Prerequisites: python 3 (>3.3), and Jupyter 4 (with all dependencies).  
 
-The current alpha release version of the lambda notebook is 0.6.4, download the source here: [https://github.com/rawlins/lambda-notebook/archive/v0.6.3.zip](https://github.com/rawlins/lambda-notebook/archive/v0.6.4.zip)
+The current alpha release version of the lambda notebook is 0.6.4, download the source here: [https://github.com/rawlins/lambda-notebook/archive/v0.6.4.zip](https://github.com/rawlins/lambda-notebook/archive/v0.6.4.zip)
 
 After you install, I highly recommend installing a full version of MathJax and switching renderers.  Instructions here: [MathJax installation](https://github.com/rawlins/lambda-notebook/wiki/MathJax-installation).
 
