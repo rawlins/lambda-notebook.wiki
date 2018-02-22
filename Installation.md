@@ -1,18 +1,18 @@
 Prerequisites: python 3 (>3.3), and Jupyter 4 (with all dependencies).  
 
-The current alpha release version of the lambda notebook is 0.6.4, download the source here: [https://github.com/rawlins/lambda-notebook/archive/v0.6.4.zip](https://github.com/rawlins/lambda-notebook/archive/v0.6.4.zip)
+The current alpha release version of the lambda notebook is 0.6.4, download the source here: [https://github.com/rawlins/lambda-notebook/archive/v0.6.4.zip](https://github.com/rawlins/lambda-notebook/archive/v0.6.4.zip). The current master version can be downloaded at: [https://github.com/rawlins/lambda-notebook/archive/master.zip](https://github.com/rawlins/lambda-notebook/archive/master.zip).
 
-After you install, I highly recommend installing a full version of MathJax and switching renderers.  Instructions here: [MathJax installation](https://github.com/rawlins/lambda-notebook/wiki/MathJax-installation).
+### Installation via anaconda+download (all platforms, recommended)
 
-### Installation via anaconda+download (all platforms, recommended for the current version)
-
-Warning, this is a ~400MB download and the process can take a bit of time, so I don't recommend doing it in class (or the like).
+The best way to install Jupyter is via Anaconda. Warning, this is a ~400MB download and the process can take a bit of time, so I don't recommend doing it in class (or the like).
 
   1. Install [Anaconda](https://www.continuum.io/downloads).  This provides all the prerequisites for the lambda notebook.
-  2. Install the lambda notebook from github, e.g. by downloading from the link above or the master at [https://github.com/rawlins/lambda-notebook/archive/master.zip](https://github.com/rawlins/lambda-notebook/archive/master.zip), or by cloning the repository locally.
+  2. Install the lambda notebook from github, either the most recent release, or the master.
   4. Run "lambda_notebook.py" in the install directory.  On some systems you should be able to just double-click on this, or double click on "lambda_notebook.command" (mac), or on "lambda_notebook.cmd" (windows).  On linux you should just run it from the command line.
 
-### Installation via pip+download (all platforms, recommended for the current version if you're comfortable with the command line)
+### Installation via pip+download (all platforms)
+
+Alternatively, you could install Jupyter from pip.
 
   1. First, install current Python 3 via [http://www.python.org/](http://www.python.org/).  See [http://ipython.org/install.html](http://ipython.org/install.html) for more on installing IPython.
   2. From the command line, use pip to install IPython/Jupyter.  It is best to do this by calling `pip3` to make it explicitly python3.  More on installing Jupyter: [http://jupyter.readthedocs.org/en/latest/install.html](http://jupyter.readthedocs.org/en/latest/install.html)
