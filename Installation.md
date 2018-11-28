@@ -4,29 +4,20 @@ The current alpha release version of the lambda notebook is 0.6.5, download the 
 
 ### Installation via anaconda+download (all platforms, recommended)
 
-The best way to install Jupyter is via Anaconda. Warning, this is a ~400MB download and the process can take a bit of time, so I don't recommend doing it in class (or the like).
+The best way to [http://jupyter.org/install](install Jupyter) is via Anaconda. Warning, this is a ~400MB download and the process can take a bit of time, so I don't recommend doing it in class (or the like).
 
   1. Install [Anaconda](https://www.continuum.io/downloads).  This provides all the prerequisites for the lambda notebook.
   2. Install the lambda notebook from github, either the most recent release, or the master.
-  4. Run "lambda_notebook.py" in the install directory.  On some systems you should be able to just double-click on this, or double click on "lambda_notebook.command" (mac), or on "lambda_notebook.cmd" (windows).  On linux you should just run it from the command line.
+  4. Run "lambda_notebook.py" in the install directory.
 
 ### Installation via pip+download (all platforms)
 
-Alternatively, you could install Jupyter from pip.
+Alternatively, you could install Jupyter from pip. See See [http://jupyter.org/install](http://jupyter.org/install) for specifics.
 
-  1. First, install current Python 3 via [http://www.python.org/](http://www.python.org/).  See [http://ipython.org/install.html](http://ipython.org/install.html) for more on installing IPython.
-  2. From the command line, use pip to install IPython/Jupyter.  It is best to do this by calling `pip3` to make it explicitly python3.  More on installing Jupyter: [http://jupyter.readthedocs.org/en/latest/install.html](http://jupyter.readthedocs.org/en/latest/install.html)
-    * Basically, run: `pip3 install jupyter`
-    * Note that to successfully finish installing, this method may require a compiler.  If you get an error message partway through the process, Jupyter notebook probably won't work.
-    * On OS X, this probably means you need to install the command line tools via XCode (a free install from the app store).  Or try [anaconda](https://www.continuum.io/downloads).
+  1. First, install current Python 3 via [http://www.python.org/](http://www.python.org/).  
+  2. From the command line, use pip to install IPython/Jupyter. Basically, run: `pip install jupyter` (or `pip3 install jupyter` depending on your python setup; see the above link).
   3. Install the lambda notebook from github, e.g. by downloading from the link above or the master at [https://github.com/rawlins/lambda-notebook/archive/master.zip](https://github.com/rawlins/lambda-notebook/archive/master.zip), or by cloning the repository locally.
   4. At the command line in the lambda_notebook directory, run `python3 lambda_notebook.py`, which will install the kernel and launch a notebook pointed at a directory with the pre-installed notebooks.
-
-### Installation via a self-contained download (mac only, easy, but very outdated)
-
-On 10.8 or later, download lambda notebook alpha version 0.5, from [https://github.com/rawlins/lambda-notebook/releases/download/v0.5/Lambda.Notebook-0.5.dmg](https://github.com/rawlins/lambda-notebook/releases/download/v0.5/Lambda.Notebook-0.5.dmg).  Open the dmg and drag the app to your Applications folder (or wherever you'd like it).  You may need to enable it in gatekeeper.  (See the README.txt for more details.)
-
-On 10.6 or 10.7, you can get a (very untested) dmg [here](https://github.com/rawlins/lambda-notebook/releases/download/v0.5/Lambda.Notebook-0.5.for.10.6.dmg).
 
 ### Other installation methods
 
