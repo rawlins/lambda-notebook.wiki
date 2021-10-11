@@ -8,7 +8,7 @@ The current master version can be downloaded at: [https://github.com/rawlins/lam
 
 ### Installation via anaconda+pip (all platforms, recommended)
 
-The best way to [http://jupyter.org/install](install Jupyter) is via Anaconda. Warning, a full Anaconda download is a ~400MB download and the process can take a bit of time, so I don't recommend doing it in class (or the like).
+The best way to [install Jupyter](http://jupyter.org/install) is via Anaconda. Warning, a full Anaconda download is a ~400MB download and the process can take a bit of time, so I don't recommend doing it in class (or the like).
 
   1. Install [Anaconda](https://www.continuum.io/downloads).  This provides all the prerequisites for the lambda notebook, including python 3 and jupyter
   2. Run `pip install lambda-notebook`.
