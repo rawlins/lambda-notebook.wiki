@@ -24,7 +24,7 @@ Alternatively, for a simpler approach you could install everything from pip:
 
 ### Using the repository version
 
-To use the repository version, download the repository somehow (e.g. `git clone https://github.com/rawlins/lambda-notebook.git`) and install the prerequisites (mainly `jupyter` and `jupyterlab`, `svgling`). Then use the `install-lambda-kernel.py` script in the main repository directory. The installed kernel will use the repository version of the `lamb` module. If you'd like this to co-exist with an installed version of the current lambda notebook release, you can use `--dev` as an argument to this script. Now, start e.g. `jupyter lab` and use the `lambda-notebook` kernel.
+To use the repository version, download the repository somehow (e.g. `git clone https://github.com/rawlins/lambda-notebook.git`) and install the prerequisites (mainly `jupyter` and `jupyterlab`, `svgling`). Then use the `install-lambda-kernel.py` script in the main repository directory. The installed kernel will use the repository version of the `lamb` module. If you'd like this to co-exist with an installed version of the current lambda notebook release, you can use `--dev` as an argument to this script (you may need to change the kernel in packaged notebooks). Now, start e.g. `jupyter lab` and use the `lambda-notebook` (or `lambda-notebook-dev` if you used `--dev`) kernel as discussed below.
 
 ## Running lambda notebooks and viewing documentation
 
