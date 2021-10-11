@@ -13,7 +13,7 @@ The best way to [install Jupyter](http://jupyter.org/install) is via Anaconda. W
   1. Install [Anaconda](https://www.continuum.io/downloads).  This provides all the prerequisites for the lambda notebook, including python 3 and jupyter
   2. Run `pip install lambda-notebook`.
 
-You can also use [Miniconda](https://docs.conda.io/en/latest/miniconda.html) or [Miniforge](https://github.com/conda-forge/miniforge), with `conda install jupyterlab`. Of course if you are using `conda` beyond this app, I highly recommend doing absolutely everything in a task-specific env, but that goes a bit [beyond this guide](https://conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html).
+You can also use [Miniconda](https://docs.conda.io/en/latest/miniconda.html) or [Miniforge](https://github.com/conda-forge/miniforge), and then do `conda install jupyterlab svgwrite` to get all the main prerequisites that are available in anaconda. Of course if you are using `conda` beyond this app, I highly recommend doing absolutely everything in a task-specific env, but that goes a bit [beyond this guide](https://conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html).
 
 ### Installation via pip (all platforms, recommended)
 
