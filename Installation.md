@@ -8,14 +8,12 @@ The current trunk version can be downloaded at: [https://github.com/rawlins/lamb
 
 ### Installation via anaconda+pip (all platforms, recommended)
 
-The best way to [install Jupyter](http://jupyter.org/install) is via Anaconda. Warning, a full Anaconda download is a ~400MB download and the process can take a bit of time, so I don't recommend doing it in class (or the like).
+The best way to [install Jupyter](http://jupyter.org/install) is via Anaconda. Warning, a full Anaconda download is a ~400MB download and the process can take a bit of time. You can also use [Miniconda](https://docs.conda.io/en/latest/miniconda.html) or [Miniforge](https://github.com/conda-forge/miniforge). In fact, on an M1/M2 Mac, I recommend miniforge.
 
-  1. Install [Anaconda](https://www.continuum.io/downloads).  This provides all the prerequisites for the lambda notebook, including python 3 and jupyter.
-  2. (Optional) create and activate an environment to work with the lambda notebook in. (Details [beyond this guide](https://conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html), but it's not too bad, and I highly recommend it.)
-  2. To make sure everything you need is present in the environment you are using, run `conda install jupyter jupyterlab svgwrite`.
-  2. Finally, run `pip install lambda-notebook`, which should install just `lambda-notebook` and `svgling` (both of these are only available via pip).
-
-You can also use [Miniconda](https://docs.conda.io/en/latest/miniconda.html) or [Miniforge](https://github.com/conda-forge/miniforge). In fact, on an M1/M2 Mac, I recommend miniforge.
+  1. Install [Anaconda](https://www.continuum.io/downloads) (or Miniconda/Miniforge).  Anaconda provides all the prerequisites for the lambda notebook, including python 3 and jupyter, with the other two, you will just download them as needed.
+  2. (Optional) create and activate an environment to work with the lambda notebook in. ([Details beyond this guide](https://conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html), but it's not too bad, and I highly recommend it.)
+  2. To make sure everything available via conda that you need is present in the environment you are using, run `conda install jupyter jupyterlab svgwrite`. (A base anaconda environment may already have most or all of this installed.)
+  2. Finally, run `pip install lambda-notebook`, which should install just `lambda-notebook` and its dependency `svgling` (both of these are only available via pip).
 
 ### Installation via pip (all platforms)
 
