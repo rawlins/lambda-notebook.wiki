@@ -1,30 +1,34 @@
-Prerequisites: python 3 (>3.3), and Jupyter 4 (with all dependencies).  
+Prerequisites: python 3 (>3.3), and Jupyter 4 (with all dependencies).  The release version is not yet compatible with python 3.10.
 
 The current alpha release version of the lambda notebook is 0.6.6.
 * It is available on PyPI via `pip install lambda-notebook`.
 * Download the source here: [https://github.com/rawlins/lambda-notebook/archive/v0.6.6.zip](https://github.com/rawlins/lambda-notebook/archive/v0.6.6.zip).
 
-The current master version can be downloaded at: [https://github.com/rawlins/lambda-notebook/archive/master.zip](https://github.com/rawlins/lambda-notebook/archive/master.zip), or via `git clone https://github.com/rawlins/lambda-notebook.git`.
+The current trunk version can be downloaded at: [https://github.com/rawlins/lambda-notebook/archive/master.zip](https://github.com/rawlins/lambda-notebook/archive/master.zip), or via `git clone https://github.com/rawlins/lambda-notebook.git`.
 
 ### Installation via anaconda+pip (all platforms, recommended)
 
 The best way to [install Jupyter](http://jupyter.org/install) is via Anaconda. Warning, a full Anaconda download is a ~400MB download and the process can take a bit of time, so I don't recommend doing it in class (or the like).
 
-  1. Install [Anaconda](https://www.continuum.io/downloads).  This provides all the prerequisites for the lambda notebook, including python 3 and jupyter
-  2. Run `pip install lambda-notebook`.
+  1. Install [Anaconda](https://www.continuum.io/downloads).  This provides all the prerequisites for the lambda notebook, including python 3 and jupyter.
+  2. (Optional) create and activate an environment to work with the lambda notebook in. (Details [beyond this guide](https://conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html), but it's not too bad, and I highly recommend it.)
+  2. To make sure everything you need is present in the environment you are using, run `conda install jupyter jupyterlab svgwrite`.
+  2. Finally, run `pip install lambda-notebook`, which should install just `lambda-notebook` and `svgling` (both of these are only available via pip).
 
-You can also use [Miniconda](https://docs.conda.io/en/latest/miniconda.html) or [Miniforge](https://github.com/conda-forge/miniforge), and then do `conda install jupyterlab svgwrite` to get all the main prerequisites that are available in anaconda. Of course if you are using `conda` beyond this app, I highly recommend doing absolutely everything in a task-specific env, but that goes a bit [beyond this guide](https://conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html).
+You can also use [Miniconda](https://docs.conda.io/en/latest/miniconda.html) or [Miniforge](https://github.com/conda-forge/miniforge). In fact, on an M1/M2 Mac, I recommend miniforge.
 
-### Installation via pip (all platforms, recommended)
+### Installation via pip (all platforms)
 
-Alternatively, for a simpler approach you could install everything from pip:
+Alternatively, you could install everything from pip:
 
   1. First, install current Python 3 via [http://www.python.org/](http://www.python.org/).
   2. Run `pip install lambda-notebook`. This will force all dependencies to be installed.
 
 ### Using the repository version
 
-To use the repository version, download the repository somehow (e.g. `git clone https://github.com/rawlins/lambda-notebook.git`) and install the prerequisites (mainly `jupyter` and `jupyterlab`, `svgling`). Then use the `install-lambda-kernel.py` script in the main repository directory. The installed kernel will use the repository version of the `lamb` module. If you'd like this to co-exist with an installed version of the current lambda notebook release, you can use `--dev` as an argument to this script (you may need to change the kernel in packaged notebooks). Now, start e.g. `jupyter lab` and use the `lambda-notebook` (or `lambda-notebook-dev` if you used `--dev`) kernel as discussed below.
+To use the repository version, download the repository (e.g. via `git clone https://github.com/rawlins/lambda-notebook.git`) and install the prerequisites into your current environment as above (you'll need `jupyter`, `jupyterlab`, `svgling`). Then use the `install-lambda-kernel.py` script in the main repository directory. The installed kernel will use the repository version of the `lamb` module from wherever you have that directory. If you'd like this to co-exist with an installed version of the current lambda notebook release, you can use `--dev` as an argument to this script (you may need to change the kernel in packaged notebooks). It is highly recommended, as above, that you do this all in some form of environment.
+
+Now, start e.g. `jupyter lab` and use the `lambda-notebook` (or `lambda-notebook-dev` if you used `--dev`) kernel as discussed below.
 
 ## Running lambda notebooks and viewing documentation
 
