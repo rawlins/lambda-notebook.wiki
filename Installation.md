@@ -14,7 +14,10 @@ The best way to [install Jupyter](http://jupyter.org/install) is via Anaconda. W
   2. (Optional) create and activate an environment to work with the lambda notebook in. ([Details beyond this guide](https://conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html), but it's not too bad, and I highly recommend it.)
   2. To make sure everything available via conda that you need is present in the environment you are using, run at the command line `conda install jupyter jupyterlab svgwrite`. (A base anaconda environment may already have most or all of this installed.)
   2. Finally, run at the command line `pip install lambda-notebook`, which should install just `lambda-notebook` and its dependency `svgling` (both of these are only available via pip).
-    * Alternative: if you've installed the full anaconda, you can run in jupyter notebook, `!pip install lambda-notebook`
+
+**Command line**: several steps above refer to the command line. On the mac, this is Terminal (which *should* be enabled for conda automatically), on linux this is your favorite terminal emulator. On Windows, if you've installed anaconda, you should be able to use the "Anaconda Prompt" App.
+
+Alternatively, if you just start jupyter lab or notebook via Anaconda Navigator, everything above that can be run on the command line can also be run in a jupyter notebook by prefixing with a `!`. E.g. `!pip install lambda-notebook`.
 
 ### Installation via pip (all platforms)
 
