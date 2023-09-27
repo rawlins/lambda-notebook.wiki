@@ -1,16 +1,16 @@
-Prerequisites: python 3 (>3.3), and Jupyter 4 (with all dependencies).  The release version is not yet compatible with python 3.10.
+Prerequisites: python 3 (>3.3), and Jupyter 4 (with all dependencies).
 
-The current alpha release version of the lambda notebook is 0.6.6.
+The current release version of the lambda notebook is 0.7.0
 * It is available on PyPI via `pip install lambda-notebook`.
-* Download the source here: [https://github.com/rawlins/lambda-notebook/archive/v0.6.6.zip](https://github.com/rawlins/lambda-notebook/archive/v0.6.6.zip).
+* Download the source here: [https://github.com/rawlins/lambda-notebook/archive/v0.7.0.zip](https://github.com/rawlins/lambda-notebook/archive/v0.7.0.zip).
 
-The current trunk version can be downloaded at: [https://github.com/rawlins/lambda-notebook/archive/master.zip](https://github.com/rawlins/lambda-notebook/archive/master.zip), or via `git clone https://github.com/rawlins/lambda-notebook.git`.
+The current trunk (unreleased) version can be downloaded at: [https://github.com/rawlins/lambda-notebook/archive/master.zip](https://github.com/rawlins/lambda-notebook/archive/master.zip), or via `git clone https://github.com/rawlins/lambda-notebook.git`.
 
 ### Installation via anaconda+pip (all platforms, recommended)
 
-The best way to [install Jupyter](http://jupyter.org/install) is via Anaconda. Warning, a full Anaconda download is a ~400MB download and the process can take a bit of time. You can also use [Miniconda](https://docs.conda.io/en/latest/miniconda.html) or [Miniforge](https://github.com/conda-forge/miniforge). In fact, on an M1/M2 Mac, I recommend miniforge.
+The best way to [install Jupyter](http://jupyter.org/install) is via Anaconda and related systems. All things equal, I recommend [Miniforge](https://github.com/conda-forge/miniforge), but regular [Anaconda](https://www.continuum.io/downloads) or [Miniconda](https://docs.conda.io/en/latest/miniconda.html) also work.
 
-  1. Install [Anaconda](https://www.continuum.io/downloads) (or Miniconda/Miniforge).  Anaconda provides all the prerequisites for the lambda notebook, including python 3 and jupyter, with the other two, you will just download them as needed.
+  1. Install one of the above package management systems.
   2. (Optional) create and activate an environment to work with the lambda notebook in. ([Details beyond this guide](https://conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html), but it's not too bad, and I highly recommend it.)
   2. To make sure everything available via conda that you need is present in the environment you are using, run at the command line `conda install jupyter jupyterlab svgwrite`. (A base anaconda environment may already have most or all of this installed.)
   2. Finally, run at the command line `pip install lambda-notebook`, which should install just `lambda-notebook` and its dependency `svgling` (both of these are only available via pip).
