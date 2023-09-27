@@ -1,10 +1,17 @@
-Prerequisites: python 3 (>3.3), and Jupyter 4 (with all dependencies).
+## Overview
+Prerequisites: python 3 (>3.3), Jupyter 4 (with all dependencies), the `svgling` package.
 
 The current release version of the lambda notebook is 0.7.0
 * It is available on PyPI via `pip install lambda-notebook`.
 * Download the source here: [https://github.com/rawlins/lambda-notebook/archive/v0.7.0.zip](https://github.com/rawlins/lambda-notebook/archive/v0.7.0.zip).
 
 The current trunk (unreleased) version can be downloaded at: [https://github.com/rawlins/lambda-notebook/archive/master.zip](https://github.com/rawlins/lambda-notebook/archive/master.zip), or via `git clone https://github.com/rawlins/lambda-notebook.git`.
+
+Installing the lambda notebook package gives you:
+* the `lamb` python package
+* the lambda notebook kernel
+
+This kernel is an extension of the regular python kernel that also imports the specialized `magic` commands used by the lambda notebook; when you create a new notebook you will be able to choose this kernel. Using it is optional, and (if the `lamb` package is installed) you can equivalently put `import lamb.auto` at the top of a notebook. However, documentation and samples use the kernel.
 
 ### Installation via anaconda+pip (all platforms, recommended)
 
