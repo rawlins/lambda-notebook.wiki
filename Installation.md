@@ -13,6 +13,8 @@ Installing the lambda notebook package gives you:
 
 This kernel is an extension of the regular python kernel that also imports the specialized `magic` commands used by the lambda notebook; when you create a new notebook you will be able to choose this kernel. Using it is optional, and (if the `lamb` package is installed) you can equivalently put `import lamb.auto` at the top of a notebook. However, documentation and samples use the kernel.
 
+To use this package in Google Colaboratory (colab), see [https://github.com/rawlins/lambda-notebook/wiki/Lambda-notebook-in-Google-Colab](here).
+
 ### Installation via anaconda+pip (all platforms, recommended)
 
 The best way to [install Jupyter](http://jupyter.org/install) is via Anaconda and related systems. All things equal, I recommend [Miniforge](https://github.com/conda-forge/miniforge), but regular [Anaconda](https://www.continuum.io/downloads) or [Miniconda](https://docs.conda.io/en/latest/miniconda.html) also work.
