@@ -6,7 +6,7 @@ It's straightforward to load and use the lambda notebook in a [google colab](htt
 !pip install lambda-notebook
 ```
 
-And then:
+And then, since you can't change the kernel, execute the following import statement:
 
 ```
 import lamb.auto
