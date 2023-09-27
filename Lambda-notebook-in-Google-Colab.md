@@ -1,10 +1,6 @@
 # Installation in Google Colab
 
-It's very straightforward to load the lambda notebook in a [google colab](https://colab.research.google.com) notebook, though (as far as I know) you can't change the kernel.
-
-**Caveat**: much of the frontend display code currently doesn't work right due to differences in mathjax parsing.
-
-To get this going do:
+It's straightforward to load and use the lambda notebook in a [google colab](https://colab.research.google.com) notebook. To get this going do:
 
 ```
 !pip install lambda-notebook
@@ -13,8 +9,7 @@ To get this going do:
 And then:
 
 ```
-import lamb.lnsetup
-lamb.lnsetup.ipython_setup()
+import lamb.auto
 ```
 
-This loads the same infrastructure as changing the kernel would, and all the lambda notebook magics and infrastructure should be loaded and in the current namespace.
+The first command ensures that the package and its dependencies are installed, and the second loads the same infrastructure as the lambda notebook kernel. After that import, and all the lambda notebook magics (`%te`, `%lamb`, and `%%lamb`) and infrastructure should be loaded and in the current namespace.
